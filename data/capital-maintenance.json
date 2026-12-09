@@ -1,11 +1,11 @@
 {
   "legalReviewedThrough": "2026-10-28",
   "otherDebt": {
-    "valueUSD": 40044000,
-    "asOf": "2026-06-30",
-    "publishedAt": "2026-08-03T23:59:59Z",
-    "sourceURL": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000044/mstr-20260630.htm",
-    "status": "Manual quarterly balance; not included in issuer dashboard debt"
+    "valueUSD": 39894000,
+    "asOf": "2026-09-30",
+    "publishedAt": "2026-11-02T23:59:59Z",
+    "sourceURL": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+    "status": "Reviewed Q3 Note 6 contractual principal maturity table. Current post-quarter balance unverified; use in subsequent issuer refresh. The $39.760m net carrying amount is not principal."
   },
   "strkConversion": {
     "priceUSD": 1000,
